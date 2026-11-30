@@ -1,0 +1,15 @@
+abstract;
+strict ( 2 );
+with hierarchy;
+
+define behavior for ZD_OTC_SO_UPLOAD_PARAM alias Param
+{
+  association _File;
+}
+
+define behavior for ZD_OTC_SO_UPLOAD_FILE alias File with control
+{
+  // exposed as Common.FieldControl = Mandatory in $metadata,
+  // but Fiori Elements (UI5 1.136) ignores it for Edm.Stream action parameters (known issue)
+  field ( mandatory : execute ) Attachment;
+}

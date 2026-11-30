@@ -1,0 +1,4 @@
+@EndUserText.label: 'Sales Order Excel Upload'
+define service ZUI_OTC_SO_UPLOAD {
+  expose ZC_OTC_SO_UPLOAD as SalesOrder;
+}

@@ -1,0 +1,38 @@
+# Excel Upload in SAP RAP – Upload Sales Orders the Clean Core Way
+
+Source code for the YouTube series **"Excel Upload in SAP RAP"** by SAP Technomaniac.
+
+**How do you upload Excel in SAP RAP?** Use a **static action with a file parameter** (a deep parameter on an abstract entity with `@Semantics.largeObject`). Fiori Elements shows a file picker in the action dialog, so you need **no UI5 code**. Read the file in ABAP with the released API **`XCO_CP_XLSX`**, and create real sales orders through SAP's released business object **`I_SalesOrderTP`** with EML (`MODIFY ENTITIES`). No Z table, no BAPI, no `GUI_UPLOAD`.
+
+Scenario: a sales team receives pre-orders from distributors as Excel files (one row = one order item). Instead of typing hundreds of lines into VA01, the user uploads the file and each order becomes a real sales order.
+
+## The series
+
+| Part | Video | Code | What you build |
+|---|---|---|---|
+| 1 | [Excel Upload in SAP RAP: Upload Sales Orders with No UI5 Code (Part 1)](https://youtu.be/CyTszcKF5XA) | [part1/](part1/) | Console test with `I_SalesOrderTP`, abstract entities with a file parameter, root view on `I_SalesOrder` filtered by PO type XLSU, unmanaged BO with a static action, file picker without UI5 code, reading the rows with `XCO_CP_XLSX` |
+| 2 | Real-world validations (coming soon) | part2/ | Convert and check **all** rows at once: Excel traps (leading zeros, serial dates, OR vs TA), bulk SELECTs, row-level error messages |
+| 3 | 10,000 rows without waiting (coming soon) | part3/ | Background creation with bgPF, one commit per order, duplicate check, application log + Upload Logs button |
+
+Each part folder contains only the objects that are **new or changed** in that part. Build part 1 first, then apply part 2, then part 3, and your system matches each video.
+
+## System used in the videos
+- SAP S/4HANA 2025 on-premise (ABAP Platform 2025, SAPUI5 1.136)
+- Eclipse ADT
+- All SAP objects used are released APIs (`I_SalesOrderTP`, `I_SalesOrder`, `XCO_CP_XLSX`, `CL_ABAP_CONTEXT_INFO`), so the code also works in an ABAP for Cloud Development package.
+
+## How to use
+1. Create a package (the videos use `ZOTC_SO_UPLOAD`) and the message class `ZOTC_SO_UPLOAD` (texts are in each part's README).
+2. Create the objects in the order of the numbered files in `partN/src/` and paste the source.
+3. Adapt the sales area, customer and material values in the console test class to your system.
+4. Open each test Excel file in Excel and save it once before uploading (see the note in part 1).
+
+## Questions
+- 📺 YouTube: [SAP Technomaniac](https://www.youtube.com/@SAPTECHNOMANIAC)
+- 💬 LinkedIn: [Ram Niwas](https://www.linkedin.com/in/ram-niwas-04/)
+- 💼 Project help: [Topmate](https://topmate.io/ram_niwas04)
+
+If this helped you, give the repository a ⭐ so other SAP developers can find it.
+
+## Licence
+[MIT](LICENSE)

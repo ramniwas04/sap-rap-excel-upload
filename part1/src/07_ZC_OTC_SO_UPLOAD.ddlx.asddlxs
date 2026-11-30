@@ -1,0 +1,32 @@
+@Metadata.layer: #CORE
+@UI.headerInfo: { typeName: 'Sales Order', typeNamePlural: 'Uploaded Sales Orders' }
+@UI.presentationVariant: [{ sortOrder: [{ by: 'SalesOrder', direction: #DESC }] }]
+annotate entity ZC_OTC_SO_UPLOAD with
+{
+  @UI.lineItem: [ { position: 10, importance: #HIGH, label: 'Sales Order' },
+                  { type: #FOR_ACTION, dataAction: 'uploadExcel', label: 'Upload Sales Orders' } ]
+  @UI.selectionField: [{ position: 10 }]
+  SalesOrder;
+
+  @UI.lineItem: [{ position: 20, importance: #HIGH, label: 'Sold-to' }]
+  @UI.selectionField: [{ position: 20 }]
+  SoldToParty;
+
+  @UI.lineItem: [{ position: 30, label: 'Customer PO' }]
+  PurchaseOrderByCustomer;
+
+  @UI.lineItem: [{ position: 40, label: 'Sales Org' }]
+  @UI.selectionField: [{ position: 30 }]
+  SalesOrganization;
+
+  @UI.lineItem: [{ position: 50, label: 'Net Value' }]
+  TotalNetAmount;
+
+  @UI.lineItem: [{ position: 60, label: 'Created On' }]
+  @UI.selectionField: [{ position: 40 }]
+  CreationDate;
+
+  @UI.lineItem: [{ position: 70, label: 'Created By' }]
+  @UI.selectionField: [{ position: 50 }]
+  CreatedByUser;
+}

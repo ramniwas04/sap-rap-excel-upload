@@ -1,0 +1,7 @@
+projection;
+strict ( 2 );
+
+define behavior for ZC_OTC_SO_UPLOAD alias SalesOrder
+{
+  use action uploadExcel;
+}

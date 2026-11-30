@@ -1,0 +1,7 @@
+*.abap text eol=lf
+*.asddls text eol=lf
+*.asbdef text eol=lf
+*.asddlxs text eol=lf
+*.asrvd text eol=lf
+*.md text eol=lf
+*.xlsx binary

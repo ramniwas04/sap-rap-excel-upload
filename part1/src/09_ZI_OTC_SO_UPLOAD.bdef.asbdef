@@ -1,0 +1,10 @@
+unmanaged implementation in class zbp_i_otc_so_upload unique;
+strict ( 2 );
+
+define behavior for ZI_OTC_SO_UPLOAD alias SalesOrder
+lock master
+authorization master ( global )
+{
+  // static: no instance selected; deep parameter: file picker in the action dialog
+  static action uploadExcel deep parameter ZD_OTC_SO_UPLOAD_PARAM;
+}
