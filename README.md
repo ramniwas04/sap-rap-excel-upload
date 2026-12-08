@@ -11,7 +11,7 @@ Scenario: a sales team receives pre-orders from distributors as Excel files (one
 | Part | Video | Code | What you build |
 |---|---|---|---|
 | 1 | [Excel Upload in SAP RAP: Upload Sales Orders with No UI5 Code (Part 1)](https://youtu.be/CyTszcKF5XA) | [part1/](part1/) | Console test with `I_SalesOrderTP`, abstract entities with a file parameter, root view on `I_SalesOrder` filtered by PO type XLSU, unmanaged BO with a static action, file picker without UI5 code, reading the rows with `XCO_CP_XLSX` |
-| 2 | Real-world validations (video coming soon) | [part2/](part2/) | Convert and check **all** rows at once: Excel traps (leading zeros, serial dates, OR vs TA), bulk SELECTs, row-level error messages |
+| 2 | [Excel Upload in SAP RAP: Validate Every Row and Show All Errors at Once (Part 2)](https://youtu.be/N8AbrPvT1pQ) | [part2/](part2/) | Convert and check **all** rows at once: Excel traps (leading zeros, serial dates, OR vs TA), bulk SELECTs, row-level error messages |
 | 3 | 10,000 rows without waiting (coming soon) | part3/ | Background creation with bgPF, one commit per order, duplicate check, application log + Upload Logs button |
 
 Each part folder contains only the objects that are **new or changed** in that part. Build part 1 first, then apply part 2, then part 3, and your system matches each video.

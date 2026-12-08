@@ -39,4 +39,4 @@ Result of this part: a Fiori Elements list of sales orders with an **Upload Sale
 
 Excel columns A–I (row 1 = header, one row = one item; rows with the same Order Ref become one order): Order Ref, Sales Org, Distribution Channel, Division, Sold-to Party, Customer PO Number, Requested Delivery Date, Material, Quantity.
 
-Next: Part 2 – real-world validations.
+Next: [Part 2 – real-world validations](../part2/README.md) ([video](https://youtu.be/N8AbrPvT1pQ)).
