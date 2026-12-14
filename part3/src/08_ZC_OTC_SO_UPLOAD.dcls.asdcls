@@ -1,0 +1,7 @@
+@EndUserText.label: 'Access control for ZC_OTC_SO_UPLOAD'
+@MappingRole: true
+define role ZC_OTC_SO_UPLOAD {
+  // a projection does NOT inherit the DCL of the view below automatically
+  grant select on ZC_OTC_SO_UPLOAD
+    where inheriting conditions from entity ZI_OTC_SO_UPLOAD;
+}

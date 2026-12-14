@@ -1,0 +1,7 @@
+@EndUserText.label: 'Access control for ZI_OTC_SO_UPLOAD'
+@MappingRole: true
+define role ZI_OTC_SO_UPLOAD {
+  // same rules as SAP's own sales order view: users only see orders of their sales orgs / order types
+  grant select on ZI_OTC_SO_UPLOAD
+    where inheriting conditions from entity I_SalesOrder;
+}
