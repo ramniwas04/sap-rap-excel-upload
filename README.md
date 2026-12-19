@@ -13,7 +13,7 @@ Scenario: a sales team receives pre-orders from distributors as Excel files (one
 | 1 | [Excel Upload in SAP RAP: Upload Sales Orders with No UI5 Code (Part 1)](https://youtu.be/CyTszcKF5XA) | [part1/](part1/) | Console test with `I_SalesOrderTP`, abstract entities with a file parameter, root view on `I_SalesOrder` filtered by PO type XLSU, unmanaged BO with a static action, file picker without UI5 code, reading the rows with `XCO_CP_XLSX` |
 | 2 | [Excel Upload in SAP RAP: Validate Every Row and Show All Errors at Once (Part 2)](https://youtu.be/N8AbrPvT1pQ) | [part2/](part2/) | Convert and check **all** rows at once: Excel traps (leading zeros, serial dates, OR vs TA), bulk SELECTs, row-level error messages |
 | 3 | [Excel Upload in SAP RAP: Create Sales Orders in the Background with bgPF + SLG1 Log (Part 3)](https://youtu.be/87GWtLMWAtg) | [part3/](part3/) | Check online, create in the background: uncontrolled bgPF operation started in the save phase, one MODIFY + COMMIT per order on `I_SalesOrderTP`, duplicate check for safe re-uploads, SLG1 application log with `CL_BALI_LOG`, access control inherited from `I_SalesOrder` |
-| 4 | Run it for real (coming soon) | – | Re-upload, SAP rejects an order, a large file |
+| 4 | Excel Upload in SAP RAP, Tested: 10,000 Rows in 2.6 s, 50 Sales Orders in the Background (Part 4) – video coming Tue 22 Dec 2026 | [part4/](part4/) | Run it for real: good file, safe re-upload, one order fails (debug bgPF; the real reason V1212 in VA01), bad file in SLG1, 10,000 rows checked in 2.6 s, 50 orders in 81 s, honest notes + two small fixes |
 
 Each part folder contains only the objects that are **new or changed** in that part. Build part 1 first, then apply part 2, then part 3, and your system matches each video.
 
