@@ -15,7 +15,11 @@ Scenario: a sales team receives pre-orders from distributors as Excel files (one
 | 3 | [Excel Upload in SAP RAP: Create Sales Orders in the Background with bgPF + SLG1 Log (Part 3)](https://youtu.be/87GWtLMWAtg) | [part3/](part3/) | Check online, create in the background: uncontrolled bgPF operation started in the save phase, one MODIFY + COMMIT per order on `I_SalesOrderTP`, duplicate check for safe re-uploads, SLG1 application log with `CL_BALI_LOG`, access control inherited from `I_SalesOrder` |
 | 4 | Excel Upload in SAP RAP, Tested: 10,000 Rows in 2.6 s, 50 Sales Orders in the Background (Part 4) – video coming Tue 22 Dec 2026 | [part4/](part4/) | Run it for real: good file, safe re-upload, one order fails (debug bgPF; the real reason V1212 in VA01), bad file in SLG1, 10,000 rows checked in 2.6 s, 50 orders in 81 s, honest notes + two small fixes |
 
-Each part folder contains only the objects that are **new or changed** in that part. Build part 1 first, then apply part 2, then part 3, and your system matches each video.
+Each part folder contains only the objects that are **new or changed** in that part. Build part 1 first, then apply part 2, part 3 and part 4, and your system matches each video.
+
+## Slides and test files
+- 📑 All slides of the series (PDF, 16 pages): [slides/Excel_Upload_in_SAP_RAP_All_Slides.pdf](slides/Excel_Upload_in_SAP_RAP_All_Slides.pdf)
+- 🧪 Test Excel files are in each part's `test-files/` folder. [TEST_DATA.md](TEST_DATA.md) lists what each file should give (rows, orders, expected errors).
 
 ## System used in the videos
 - SAP S/4HANA 2025 on-premise (ABAP Platform 2025, SAPUI5 1.136)
