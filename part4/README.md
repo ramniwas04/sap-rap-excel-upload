@@ -1,6 +1,6 @@
 # Part 4 – Run it for real: 10,000 rows, 50 orders in the background, debugging bgPF
 
-📺 Video: **Excel Upload in SAP RAP, Tested: 10,000 Rows in 2.6 s, 50 Sales Orders in the Background (Part 4)** – link follows when the video is live.
+📺 Video: [Excel Upload in SAP RAP, Tested: 10,000 Rows in 2.6 s, 50 Sales Orders in the Background (Part 4)](https://www.youtube.com/watch?v=iyJHdl8ERuM&list=PLI1AhjEkOypk)
 
 Built on top of [Part 3](../part3/README.md).
 

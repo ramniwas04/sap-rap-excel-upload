@@ -1,6 +1,6 @@
 # Part 1 – Design + file upload without UI5 code
 
-📺 Video: [Excel Upload in SAP RAP: Upload Sales Orders with No UI5 Code, Clean Core (Part 1)](https://youtu.be/CyTszcKF5XA)
+📺 Video: [Excel Upload in SAP RAP: Upload Sales Orders with No UI5 Code, Clean Core (Part 1)](https://www.youtube.com/watch?v=CyTszcKF5XA&list=PLI1AhjEkOypk)
 
 Result of this part: a Fiori Elements list of sales orders with an **Upload Sales Orders** button. The button opens a dialog with a file picker (no UI5 code). The action reads the Excel file with `XCO_CP_XLSX` and reports **"5 rows read from part1_demo.xlsx"**. Creating the orders from the file comes in Part 3; here a console class proves that `I_SalesOrderTP` can create an order.
 
@@ -39,4 +39,4 @@ Result of this part: a Fiori Elements list of sales orders with an **Upload Sale
 
 Excel columns A–I (row 1 = header, one row = one item; rows with the same Order Ref become one order): Order Ref, Sales Org, Distribution Channel, Division, Sold-to Party, Customer PO Number, Requested Delivery Date, Material, Quantity.
 
-Next: [Part 2 – real-world validations](../part2/README.md) ([video](https://youtu.be/N8AbrPvT1pQ)).
+Next: [Part 2 – real-world validations](../part2/README.md) ([video](https://www.youtube.com/watch?v=N8AbrPvT1pQ&list=PLI1AhjEkOypk)).

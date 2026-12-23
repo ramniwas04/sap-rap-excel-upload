@@ -1,6 +1,6 @@
 # Part 3 – Create the sales orders in the background with bgPF + an SLG1 log
 
-📺 Video: [Excel Upload in SAP RAP: Create Sales Orders in the Background with bgPF + SLG1 Log (Part 3)](https://youtu.be/87GWtLMWAtg)
+📺 Video: [Excel Upload in SAP RAP: Create Sales Orders in the Background with bgPF + SLG1 Log (Part 3)](https://www.youtube.com/watch?v=87GWtLMWAtg&list=PLI1AhjEkOypk)
 
 Result of this part: a clean file is **checked online** (Part 2) and the sales orders are then **created in the background** by the background processing framework (bgPF). The user gets "5 rows / 3 orders accepted - created in background. Refresh to see them" within seconds. Every order (created, skipped or failed) is written to an **application log in SLG1**.
 

@@ -1,6 +1,6 @@
 # Part 2 – Real-world validations: check every row, show all errors at once
 
-📺 Video: [Excel Upload in SAP RAP: Validate Every Row and Show All Errors at Once (Part 2)](https://youtu.be/N8AbrPvT1pQ)
+📺 Video: [Excel Upload in SAP RAP: Validate Every Row and Show All Errors at Once (Part 2)](https://www.youtube.com/watch?v=N8AbrPvT1pQ&list=PLI1AhjEkOypk)
 
 Result of this part: the **Upload Sales Orders** action no longer accepts a bad file. Every row is converted and checked first, and **all** errors come back together in one pop-up, each with its Excel row number. Nothing is created until the whole file is clean. If the file is clean, you get "5 rows / 3 orders passed all checks". The orders themselves are created in the background in Part 3.
 
